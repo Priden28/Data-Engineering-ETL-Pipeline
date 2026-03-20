@@ -1,0 +1,35 @@
+# Pipeline configuration
+# All values can be overridden by environment variables:
+#   DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD, DB_SCHEMA
+#   FILE_CUSTOMERS, FILE_ORDERS, FILE_ORDER_ITEMS
+
+database:
+  host:     "${DB_HOST:localhost}"
+  port:     "${DB_PORT:5432}"
+  dbname:   "${DB_NAME:pipeline_db}"
+  user:     "${DB_USER:postgres}"
+  password: "${DB_PASSWORD:B@rnat028}"
+
+files:
+  customers:   "${FILE_CUSTOMERS:data/customers.csv}"
+  orders:      "${FILE_ORDERS:data/orders.jsonl}"
+  order_items: "${FILE_ORDER_ITEMS:data/order_items.csv}"
+
+pipeline:
+  # How to handle orders referencing unknown customers:
+  #   "quarantine" — skip those orders and log them (chosen approach)
+  #   "drop"       — silently discard
+  unknown_customer_strategy: "quarantine"
+
+  # How to handle invalid order status values:
+  #   "quarantine" — skip those orders and log them (chosen approach)
+  #   "default"    — remap to a default (e.g. "placed")
+  invalid_status_strategy: "quarantine"
+
+  # How to handle non-positive quantities / unit_prices in order_items:
+  #   "quarantine" — skip those lines and log them (chosen approach)
+  #   "fix"        — set to 1 / 0.01 as a floor
+  nonpositive_items_strategy: "quarantine"
+
+  log_level: "INFO"
+  log_file:  "logs/pipeline.log"

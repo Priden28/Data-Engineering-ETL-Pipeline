@@ -1,0 +1,49 @@
+# docker-compose.yml
+# Starts PostgreSQL + runs the pipeline against it.
+#
+# Usage:
+#   docker compose up --build          # build image + run everything
+#   docker compose run pipeline init   # create schema only
+#   docker compose run pipeline run    # run ETL only
+#   docker compose run pipeline pytest tests/ -v   # run tests
+
+services:
+
+  # ── PostgreSQL ────────────────────────────────────────────────
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER:     postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB:       pipeline_db
+    ports:
+      - "5433:5432"   # expose on 5433 so it doesn't clash with your local PostgreSQL 18
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d pipeline_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ── Pipeline ──────────────────────────────────────────────────
+  pipeline:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy   # wait for Postgres to be ready
+    environment:
+      DB_HOST:     db                # 'db' is the service name above
+      DB_PORT:     5432
+      DB_NAME:     pipeline_db
+      DB_USER:     postgres
+      DB_PASSWORD: postgres
+    volumes:
+      - ./data:/app/data             # mount your local data/ folder into the container
+      - ./logs:/app/logs             # mount logs back out so you can read them locally
+    command: >
+      sh -c "python main.py init && python main.py run"
+
+volumes:
+  pgdata:

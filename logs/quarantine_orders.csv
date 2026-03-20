@@ -1,0 +1,5 @@
+order_id,customer_id,order_ts,status,total_amount,currency,quarantine_reason
+1004,3,2024-03-03 11:30:00+00:00,processing,60.0,ZAR,invalid_status
+1003,999,2024-03-02 08:00:00+00:00,placed,75.0,ZAR,unknown_customer_id
+1006,5,2024-03-05 11:15:00+00:00,refunded,48.9,ZAR,unknown_customer_id
+1007,6,2024-03-05 14:00:00+00:00,shipped,10.0,ZAR,unknown_customer_id

@@ -1,0 +1,8 @@
+order_id,line_no,sku,quantity,unit_price,category,quarantine_reason
+1004,2,D-333,0,45.0,Books,non_positive_quantity
+1005,1,E-777,1,0.0,Electronics,non_positive_unit_price
+1008,2,H-655,1,0.0,Sports,non_positive_unit_price
+1003,1,C-100,1,75.0,Toys,order_id_not_loaded
+1004,1,D-222,1,60.0,Books,order_id_not_loaded
+1006,1,F-900,3,16.3,Beauty,order_id_not_loaded
+1007,1,G-321,1,10.0,Stationery,order_id_not_loaded

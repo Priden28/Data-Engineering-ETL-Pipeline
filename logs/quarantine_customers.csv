@@ -1,0 +1,3 @@
+customer_id,email,full_name,signup_date,country_code,is_active,quarantine_reason
+6,bademail,No At Sign,2024-01-05,ZA,True,invalid_email_format
+5,dup.email@example.com,Dupe B,2024-02-01,ZA,True,duplicate_email_later_signup

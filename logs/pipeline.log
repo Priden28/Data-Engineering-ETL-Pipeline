@@ -1,0 +1,366 @@
+2026-03-20 16:52:53  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 16:52:53  ERROR     pipeline  Pipeline failed: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 38, in _connect
+    import psycopg  # psycopg v3
+    ^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\__init__.py", line 9, in <module>
+    from . import pq  # noqa: F401 import early to stabilize side effects
+    ^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 114, in <module>
+    import_from_libpq()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 108, in import_from_libpq
+    raise ImportError(f"""\
+ImportError: no pq wrapper available.
+Attempts made:
+- couldn't import psycopg 'c' implementation: No module named 'psycopg_c'
+- couldn't import psycopg 'binary' implementation: No module named 'psycopg_binary'
+- couldn't import psycopg 'python' implementation: libpq library not found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 40, in _connect
+    raise ImportError(
+ImportError: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+2026-03-20 16:53:25  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 16:53:25  ERROR     pipeline  Pipeline failed: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 38, in _connect
+    import psycopg  # psycopg v3
+    ^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\__init__.py", line 9, in <module>
+    from . import pq  # noqa: F401 import early to stabilize side effects
+    ^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 114, in <module>
+    import_from_libpq()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 108, in import_from_libpq
+    raise ImportError(f"""\
+ImportError: no pq wrapper available.
+Attempts made:
+- couldn't import psycopg 'c' implementation: No module named 'psycopg_c'
+- couldn't import psycopg 'binary' implementation: No module named 'psycopg_binary'
+- couldn't import psycopg 'python' implementation: libpq library not found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 40, in _connect
+    raise ImportError(
+ImportError: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+2026-03-20 16:56:05  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 16:56:05  ERROR     pipeline  Pipeline failed: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 38, in _connect
+    import psycopg  # psycopg v3
+    ^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\__init__.py", line 9, in <module>
+    from . import pq  # noqa: F401 import early to stabilize side effects
+    ^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 114, in <module>
+    import_from_libpq()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\pq\__init__.py", line 108, in import_from_libpq
+    raise ImportError(f"""\
+ImportError: no pq wrapper available.
+Attempts made:
+- couldn't import psycopg 'c' implementation: No module named 'psycopg_c'
+- couldn't import psycopg 'binary' implementation: No module named 'psycopg_binary'
+- couldn't import psycopg 'python' implementation: libpq library not found
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 40, in _connect
+    raise ImportError(
+ImportError: psycopg (v3) is not installed. Run:  pip install 'psycopg[binary]'
+2026-03-20 16:58:30  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 16:58:34  ERROR     pipeline  Pipeline failed: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 43, in _connect
+    return psycopg.connect(cfg.database.conninfo, autocommit=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+2026-03-20 17:00:22  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:00:23  ERROR     pipeline  Pipeline failed: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 43, in _connect
+    return psycopg.connect(cfg.database.conninfo, autocommit=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+2026-03-20 17:25:39  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:25:41  ERROR     pipeline  Pipeline failed: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 43, in _connect
+    return psycopg.connect(cfg.database.conninfo, autocommit=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+2026-03-20 17:28:17  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:28:18  ERROR     pipeline  Pipeline failed: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 43, in _connect
+    return psycopg.connect(cfg.database.conninfo, autocommit=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+2026-03-20 17:29:24  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:29:25  ERROR     pipeline  Pipeline failed: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 53, in cmd_init
+    conn = _connect(cfg)
+           ^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 43, in _connect
+    return psycopg.connect(cfg.database.conninfo, autocommit=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\connection.py", line 130, in connect
+    raise new_ex.with_traceback(None)
+psycopg.OperationalError: connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+Multiple connection attempts failed. All failures were:
+- host: 'localhost', port: '5432', hostaddr: '::1': connection failed: connection to server at "::1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+- host: 'localhost', port: '5432', hostaddr: '127.0.0.1': connection failed: connection to server at "127.0.0.1", port 5432 failed: FATAL:  password authentication failed for user "postgres"
+2026-03-20 17:48:15  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:48:24  INFO      pipeline  === INIT: complete ===
+2026-03-20 17:49:28  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 17:49:28  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 17:49:28  ERROR     pipeline  Pipeline failed: [Errno 2] No such file or directory: 'data\\customers.csv'
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 70, in cmd_run
+    customers_df, customers_q = transform.ingest_customers(cfg.files.customers)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\transform.py", line 50, in ingest_customers
+    df = pd.read_csv(
+         ^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 948, in read_csv
+    return _read(filepath_or_buffer, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 611, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 1448, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\parsers\readers.py", line 1705, in _make_engine
+    self.handles = get_handle(
+                   ^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\common.py", line 863, in get_handle
+    handle = open(
+             ^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data\\customers.csv'
+2026-03-20 17:53:57  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 17:53:57  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 17:53:57  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 17:53:57  ERROR     pipeline  Pipeline failed: Expected object or value
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 78, in cmd_run
+    orders_df, orders_q = transform.ingest_orders(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\transform.py", line 149, in ingest_orders
+    df = pd.read_json(path, lines=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 804, in read_json
+    return json_reader.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1012, in read
+    obj = self._get_object_parser(self._combine_lines(data_lines))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1040, in _get_object_parser
+    obj = FrameParser(json, **kwargs).parse()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1173, in parse
+    self._parse()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1366, in _parse
+    ujson_loads(json, precise_float=self.precise_float), dtype=None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Expected object or value
+2026-03-20 17:54:24  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 17:54:24  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 17:54:24  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 17:54:24  ERROR     pipeline  Pipeline failed: Expected object or value
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 78, in cmd_run
+    orders_df, orders_q = transform.ingest_orders(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\transform.py", line 149, in ingest_orders
+    df = pd.read_json(path, lines=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 804, in read_json
+    return json_reader.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1012, in read
+    obj = self._get_object_parser(self._combine_lines(data_lines))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1040, in _get_object_parser
+    obj = FrameParser(json, **kwargs).parse()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1173, in parse
+    self._parse()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1366, in _parse
+    ujson_loads(json, precise_float=self.precise_float), dtype=None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Expected object or value
+2026-03-20 18:06:35  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 18:06:35  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 18:06:35  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 18:06:35  ERROR     pipeline  Pipeline failed: Expected object or value
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 78, in cmd_run
+    orders_df, orders_q = transform.ingest_orders(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\transform.py", line 149, in ingest_orders
+    df = pd.read_json(path, lines=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 804, in read_json
+    return json_reader.read()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1012, in read
+    obj = self._get_object_parser(self._combine_lines(data_lines))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1040, in _get_object_parser
+    obj = FrameParser(json, **kwargs).parse()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1173, in parse
+    self._parse()
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\pandas\io\json\_json.py", line 1366, in _parse
+    ujson_loads(json, precise_float=self.precise_float), dtype=None
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Expected object or value
+2026-03-20 18:14:12  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 18:14:12  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 18:14:12  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 18:14:12  ERROR     pipeline  Pipeline failed: [Errno 2] No such file or directory: 'data\\orders.jsonl'
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 78, in cmd_run
+    orders_df, orders_q = transform.ingest_orders(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\transform.py", line 150, in ingest_orders
+    text = open(path, encoding="utf-8").read()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data\\orders.jsonl'
+2026-03-20 18:16:01  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 18:16:01  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 18:16:01  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 18:16:02  INFO      pipeline  --- Step 3/3: order_items ---
+2026-03-20 18:16:02  INFO      pipeline  --- Loading into PostgreSQL ---
+2026-03-20 18:16:04  ERROR     pipeline  Pipeline failed: cannot adapt type 'NAType' using placeholder '%s' (format: AUTO)
+Traceback (most recent call last):
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 224, in <module>
+    COMMANDS[command](cfg, log)
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\main.py", line 105, in cmd_run
+    n_customers = loader.load_customers(conn, customers_df)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\loader.py", line 145, in load_customers
+    return _load_table(conn, "customers", df, columns)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\loader.py", line 133, in _load_table
+    n = _batch_insert(conn, table, df, columns)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Student3\OneDrive\Desktop\OfferZen_DataEngineer\loader.py", line 103, in _batch_insert
+    cur.executemany(sql, batch)
+  File "C:\Users\Student3\AppData\Local\Programs\Python\Python311\Lib\site-packages\psycopg\cursor.py", line 148, in executemany
+    raise ex.with_traceback(None)
+psycopg.ProgrammingError: cannot adapt type 'NAType' using placeholder '%s' (format: AUTO)
+2026-03-20 18:20:24  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 18:20:24  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 18:20:24  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 18:20:24  INFO      pipeline  --- Step 3/3: order_items ---
+2026-03-20 18:20:24  INFO      pipeline  --- Loading into PostgreSQL ---
+2026-03-20 18:20:26  INFO      pipeline  === RUN complete in 1.71s | customers=4 orders=6 items=5 ===
+2026-03-20 18:20:26  INFO      pipeline  Quarantined — customers=2  orders=4  items=7
+2026-03-20 17:27:40  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 17:27:41  INFO      pipeline  === INIT: complete ===
+2026-03-20 17:27:42  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 17:27:42  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 17:27:42  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 17:27:42  INFO      pipeline  --- Step 3/3: order_items ---
+2026-03-20 17:27:42  INFO      pipeline  --- Loading into PostgreSQL ---
+2026-03-20 17:27:43  INFO      pipeline  === RUN complete in 0.49s | customers=4 orders=6 items=5 ===
+2026-03-20 17:27:43  INFO      pipeline  Quarantined — customers=2  orders=4  items=7
+2026-03-20 18:30:09  INFO      pipeline  === INIT: applying schema ===
+2026-03-20 18:30:11  INFO      pipeline  === INIT: complete ===
+2026-03-20 18:30:16  INFO      pipeline  === RUN: pipeline start ===
+2026-03-20 18:30:16  INFO      pipeline  --- Step 1/3: customers ---
+2026-03-20 18:30:17  INFO      pipeline  --- Step 2/3: orders ---
+2026-03-20 18:30:17  INFO      pipeline  --- Step 3/3: order_items ---
+2026-03-20 18:30:17  INFO      pipeline  --- Loading into PostgreSQL ---
+2026-03-20 18:30:18  INFO      pipeline  === RUN complete in 1.65s | customers=4 orders=6 items=5 ===
+2026-03-20 18:30:18  INFO      pipeline  Quarantined — customers=2  orders=4  items=7

@@ -1,0 +1,15 @@
+# .dockerignore — files excluded from the Docker build context
+
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+logs/
+*.log
+
+# Don't bake data files into the image — mount them at runtime instead
+data/
+
+# Local dev files
+.env
+*.egg-info/
